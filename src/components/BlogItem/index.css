@@ -1,0 +1,31 @@
+/* Write your CSS code here */
+/* Write your CSS code here */
+.blog-item {
+  background-color: #ffffff;
+  border: 1px solid #d3d3d3;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+}
+
+.blog-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.blog-title {
+  font-size: 20px;
+  color: #12022f;
+  margin: 0;
+}
+
+.blog-date {
+  font-size: 14px;
+  color: #9aa5b1;
+}
+
+.blog-description {
+  color: #616e7c;
+  margin-top: 10px;
+}
